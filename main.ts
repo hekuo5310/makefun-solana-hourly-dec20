@@ -15,6 +15,7 @@ import { runBars, type OrderInput } from './vendor/makefun-bars.ts';
 
 const SLIPPAGE_BPS = 1000;
 const REBALANCE_EVERY = 6;
+// Top three weights; each stays under the 25% per-symbol cap.
 const WEIGHTS = [0.24, 0.18, 0.12];
 const FAST_SPAN = 6;
 const SLOW_SPAN = 24;
