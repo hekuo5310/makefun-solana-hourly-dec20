@@ -9,6 +9,8 @@
 // buy-and-hold when the tape falls; protective exits run every bar.
 //
 // Deterministic: no wall clock, no randomness, no I/O of its own.
+// Revised: protective exits checked before rebalancing so a cut
+// position is never bought back in the same bar.
 import { runBars, type OrderInput } from './vendor/makefun-bars.ts';
 
 const SLIPPAGE_BPS = 1000;
